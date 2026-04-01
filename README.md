@@ -1,2 +1,2 @@
 # belajar-nodeJs
-repository utk belajar nodeJs dan penggunaan github
+repository utk belajar nodeJs dan penggunaan github adalah pokokny
